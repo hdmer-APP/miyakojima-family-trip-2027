@@ -29,7 +29,10 @@ const coralSea = current.find((row) => row.id === 'coral_sea_villa_okinawa_miyak
 assert(coralSea, 'Coral Sea Villa 必須保留在最終候選與住宿監看清單');
 assert.equal(coralSea.priority, 'FINALIST');
 assert.equal(coralSea.decision_gate, 'FLIGHT_CONFIRMED_AND_TARGET_DATES_BOOKABLE');
-assert.equal(coralSea.availability_status, 'UNKNOWN', '未查到目標日期房況前不得推定可訂');
+assert(
+  ['UNKNOWN', 'UNAVAILABLE_OR_NOT_RELEASED'].includes(coralSea.availability_status),
+  '未查到目標日期可售房型前不得推定可訂',
+);
 assert(stayHtml.includes('Coral Sea Villa OKINAWA MIYAKOJIMA'), '住宿比較頁必須列出 Coral Sea Villa 最終候選');
 assert(stayHtml.includes('機票確認'), '住宿比較頁必須保留 Coral Sea Villa 的決策時點');
 
