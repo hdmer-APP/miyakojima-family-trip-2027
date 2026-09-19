@@ -42,7 +42,7 @@
       "availability_status": "AVAILABLE",
       "room_or_villa_type": "Two-Bedroom House · free-cancellation plan",
       "currency": "TWD",
-      "final_total_twd": 28741,
+      "final_total_twd": 28327,
       "tax_status": "INCLUDED",
       "cancellation_policy": "Booking.com 顯示 2027-05-06 前可免費取消，之後依方案條款收費。",
       "free_cancellation": true,
@@ -52,18 +52,18 @@
         "https://whiteshisa.com/",
         "https://www.booking.com/hotel/jp/gong-gu-dao-white-shisa-howaitosisa.html?checkin=2027-05-13&checkout=2027-05-17&no_rooms=1&group_adults=5&selected_currency=TWD"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
+      "checked_at": "2026-09-19T18:46:26+08:00",
       "confidence": "HIGH",
-      "notes": "Booking.com 顯示 5 位成人、4 晚免費取消方案 NT$28,741，較 9/15 低 NT$82（0.28%），頁面標示含稅費；同頁不可退款方案為 NT$26,031。未達通知門檻。"
+      "notes": "Booking.com 顯示 5 位成人、4 晚免費取消方案 NT$28,327，較 9/18 低 NT$414（1.44%），頁面標示含稅費；同頁不可退款方案為 NT$25,656。未達通知門檻。"
     },
-    "history_count": 18,
+    "history_count": 19,
     "availability_status": "AVAILABLE",
-    "display_price_twd": 28741,
+    "display_price_twd": 28327,
     "accommodation_tax_status": "INCLUDED",
     "accommodation_tax_twd": 0,
-    "effective_cost_twd": 28741,
-    "price_per_person_twd": 5748,
-    "effective_price_per_person_twd": 5748,
+    "effective_cost_twd": 28327,
+    "price_per_person_twd": 5665,
+    "effective_price_per_person_twd": 5665,
     "upgrade_cost_vs_white_shisa_twd": 0,
     "displayed_price_difference_twd": 0,
     "budget_limit_twd": 50000,
@@ -136,11 +136,11 @@
         "https://private-ingya.com/",
         "https://airhost131180.airhost.co/ja/houses/794104?start_date=2027-05-13&end_date=2027-05-17"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
+      "checked_at": "2026-09-19T18:46:26+08:00",
       "confidence": "HIGH",
-      "notes": "官方 AirHost 顯示住宿費 JPY 240,000、追加人數費 JPY 20,000、清潔費 JPY 30,000，含消費稅總計 JPY 290,000；以臺銀即期賣出 0.2070 換算約 NT$60,030，超過預算。宿泊稅是否已含仍為 UNKNOWN。"
+      "notes": "官方 AirHost 顯示住宿費 JPY 240,000、追加人數費 JPY 20,000、清潔費 JPY 30,000，含消費稅總計 JPY 290,000；依最近一次 full 掃描匯率 0.2070 換算約 NT$60,030，超過預算。宿泊稅是否已含仍為 UNKNOWN。"
     },
-    "history_count": 17,
+    "history_count": 18,
     "availability_status": "AVAILABLE",
     "display_price_twd": 60030,
     "accommodation_tax_status": "UNKNOWN",
@@ -149,7 +149,7 @@
     "price_per_person_twd": 12006,
     "effective_price_per_person_twd": null,
     "upgrade_cost_vs_white_shisa_twd": null,
-    "displayed_price_difference_twd": 31289,
+    "displayed_price_difference_twd": 31703,
     "budget_limit_twd": 50000,
     "within_budget": false,
     "score": 70,
@@ -219,11 +219,11 @@
         "https://www.villa-aparagi.com/",
         "https://villa-aparagi.booking.chillnn.com/ja/"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
+      "checked_at": "2026-09-19T18:46:26+08:00",
       "confidence": "HIGH",
-      "notes": "官方 Chillnn 月曆的 2027-05-13 至 05-16 已不再顯示每晚價格，且同月日期均無價格；無法區分已售罄或尚未釋房，因此不沿用舊總價。官網仍刊載 60 日前預訂 15% 折扣的一般方案說明。"
+      "notes": "官方 Chillnn 月曆的 2027-05-13 至 05-16 仍未顯示每晚價格；無法區分已售罄或尚未釋房，因此不沿用舊總價。官網仍刊載 60 日前預訂 15% 折扣的一般方案說明。"
     },
-    "history_count": 17,
+    "history_count": 18,
     "availability_status": "UNAVAILABLE_OR_NOT_RELEASED",
     "display_price_twd": null,
     "accommodation_tax_status": "UNKNOWN",
@@ -304,11 +304,11 @@
         "https://villaze.net/maehama/",
         "https://beds24.com/booking2.php?propid=305316&checkin=2027-05-13&numnight=4&numadult=5&numchild=0"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
+      "checked_at": "2026-09-19T18:46:26+08:00",
       "confidence": "HIGH",
-      "notes": "官方 Beds24 顯示 5 位成人、4 晚 JPY 270,920（2–5 night plan，10% OFF），依本次匯率約 NT$56,080，超過預算。3 晚以上免費租車仍須 EARTHCAR 會員註冊及另行預約，保險、車型與可量化價值未確認。"
+      "notes": "官方 Beds24 顯示 5 位成人、4 晚 JPY 270,920（2–5 night plan，10% OFF），依最近一次 full 掃描匯率約 NT$56,080，超過預算。3 晚以上免費租車仍須 EARTHCAR 會員註冊及另行預約，保險、車型與可量化價值未確認。"
     },
-    "history_count": 17,
+    "history_count": 18,
     "availability_status": "AVAILABLE",
     "display_price_twd": 56080,
     "accommodation_tax_status": "UNKNOWN",
@@ -317,7 +317,7 @@
     "price_per_person_twd": 11216,
     "effective_price_per_person_twd": null,
     "upgrade_cost_vs_white_shisa_twd": null,
-    "displayed_price_difference_twd": 27339,
+    "displayed_price_difference_twd": 27753,
     "budget_limit_twd": 50000,
     "within_budget": false,
     "score": 49,
@@ -383,11 +383,11 @@
         "https://www.palm-resorts.com/en/villacapri",
         "https://bw.tripla.ai/booking/result?code=c67998ca6bc648a480a1dae1f5a15def&checkin=2027%2F05%2F13&checkout=2027%2F05%2F17&type=plan&is_day_use=false&order=recommended&is_including_occupied=false&adults=5&kids_tiers=%5B%5D&room_count=1&locale=en"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
+      "checked_at": "2026-09-19T18:46:26+08:00",
       "confidence": "HIGH",
       "notes": "官方 Tripla 以目標日期、5 位成人、1 間查詢仍回覆 no available rooms；無法區分尚未釋房或已無房。頁面明示 2027-02-01 起宿泊稅於入住時另付。"
     },
-    "history_count": 17,
+    "history_count": 18,
     "availability_status": "UNAVAILABLE_OR_NOT_RELEASED",
     "display_price_twd": null,
     "accommodation_tax_status": "EXCLUDED",
@@ -449,7 +449,7 @@
       "beach_walk_minutes": null,
       "beach_drive_minutes": null
     },
-    "notes": "🐢 海龜活動區附近，不保證目擊。🏖️ 目標棟別步行路線與沖洗動線待確認。👵 長輩可留在 Villa，其他家人步行玩海。官方訂房引擎已確認目標日期 5 人連泊方案 JPY 429,525；Toilet 與 Bathroom 在官方確認前維持 UNKNOWN，兩者均至少 2 才升 S。",
+    "notes": "🐢 海龜活動區附近，不保證目擊。🏖️ 目標棟別步行路線與沖洗動線待確認。👵 長輩可留在 Villa，其他家人步行玩海。2026-09-19 官方 Chillnn 已確認 5 位成人、4 晚連泊方案與兩房泳池房型總價 JPY 429,525，超過 NT$50,000；Toilet 與 Bathroom 在官方確認前維持 UNKNOWN，兩者均至少 2 才升 S。",
     "observation": {
       "property_id": "feliz_ueno_2br",
       "property_name": "Feliz Villa Suite Miyakojima Ueno 2 Bedroom",
@@ -457,10 +457,10 @@
       "check_out": "2027-05-17",
       "guests": 5,
       "nights": 4,
-      "availability_status": "MANUAL_CHECK_REQUIRED",
+      "availability_status": "AVAILABLE",
       "room_or_villa_type": "2 Bedroom Type with Pool (capacity 7) · consecutive-night plan",
       "currency": "JPY",
-      "final_total_jpy": null,
+      "final_total_jpy": 429525,
       "final_total_twd": null,
       "tax_status": "UNKNOWN",
       "cancellation_policy": "官網一般條款顯示入住當日及前 1 日收含稅價 100%、6 日前起收 50%；目標連泊方案完整條款仍待付款頁確認。",
@@ -471,22 +471,22 @@
         "https://nikken-hotelmgt.co.jp/ueno/",
         "https://felizvilla-miyakojima-ueno.snack.chillnn.com/ja/"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
-      "confidence": "MEDIUM",
-      "notes": "官方 Chillnn 日曆顯示 2027-05-13 JPY 68,000、05-14 至 05-16 各 JPY 71,400，日期可選；但本次無法可靠完成 5 位成人連泊方案的最終總價步驟，因此不沿用舊價並標記 MANUAL_CHECK_REQUIRED。Toilet 與 Bathroom/Shower 數量仍維持 UNKNOWN。"
+      "checked_at": "2026-09-19T18:46:26+08:00",
+      "confidence": "HIGH",
+      "notes": "官方 Chillnn 已可完成 5 位成人、2027-05-13 至 05-17、連泊方案、兩房泳池房型選擇，顯示折扣前 JPY 477,250、最終總價 JPY 429,525；依最近一次 full 掃描匯率約 NT$88,912，遠超預算。Toilet 與 Bathroom/Shower 數量仍維持 UNKNOWN。"
     },
-    "history_count": 17,
-    "availability_status": "MANUAL_CHECK_REQUIRED",
-    "display_price_twd": null,
+    "history_count": 18,
+    "availability_status": "AVAILABLE",
+    "display_price_twd": 88912,
     "accommodation_tax_status": "UNKNOWN",
     "accommodation_tax_twd": null,
     "effective_cost_twd": null,
-    "price_per_person_twd": null,
+    "price_per_person_twd": 17782,
     "effective_price_per_person_twd": null,
     "upgrade_cost_vs_white_shisa_twd": null,
-    "displayed_price_difference_twd": null,
+    "displayed_price_difference_twd": 60585,
     "budget_limit_twd": 50000,
-    "within_budget": null,
+    "within_budget": false,
     "score": 24,
     "score_breakdown": {
       "toilets": 0,
@@ -531,7 +531,7 @@
       "beach_walk_minutes": null,
       "beach_drive_minutes": 5
     },
-    "notes": "Airbnb 目標日期顯示 5 人 4 晚 NT$41,170；5 Bedroom、2 Shower、2 Toilet、完整廚房及洗衣乾衣設備。長輩無階差動線與 2027 宿泊稅仍待確認。",
+    "notes": "Airbnb 目標日期顯示 5 人 4 晚 NT$41,485；5 Bedroom、2 Shower、2 Toilet、完整廚房及洗衣乾衣設備。長輩無階差動線與 2027 宿泊稅仍待確認。",
     "observation": {
       "property_id": "nangoku_ryoso_island",
       "property_name": "南國旅荘アイランド",
@@ -553,11 +553,11 @@
         "https://385island.com/",
         "https://www.airbnb.com.tw/rooms/44113904?check_in=2027-05-13&check_out=2027-05-17&guests=5&adults=5"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
+      "checked_at": "2026-09-19T18:46:26+08:00",
       "confidence": "HIGH",
-      "notes": "Airbnb 顯示 5 位成人、4 晚 NT$41,485，較 9/15 低 NT$303（0.73%），未達通知門檻；5 間臥室、2 間淋浴、2 間廁所、完整廚房與洗衣乾衣設備未變。"
+      "notes": "Airbnb 顯示 5 位成人、4 晚 NT$41,485，與 9/18 相同；5 間臥室、2 間衛浴、完整廚房與洗衣乾衣設備未變。"
     },
-    "history_count": 16,
+    "history_count": 17,
     "availability_status": "AVAILABLE",
     "display_price_twd": 41485,
     "accommodation_tax_status": "UNKNOWN",
@@ -566,7 +566,7 @@
     "price_per_person_twd": 8297,
     "effective_price_per_person_twd": null,
     "upgrade_cost_vs_white_shisa_twd": null,
-    "displayed_price_difference_twd": 12744,
+    "displayed_price_difference_twd": 13158,
     "budget_limit_twd": 50000,
     "within_budget": true,
     "score": 69,
@@ -613,7 +613,7 @@
       "beach_walk_minutes": null,
       "beach_drive_minutes": null
     },
-    "notes": "Airbnb 目標日期顯示 5 人 4 晚 NT$45,752；2 Shower、2 Toilet、廚房與洗衣機。整個二樓且僅能走樓梯，新上架零評價，繁華街夜間噪音風險較高。",
+    "notes": "Airbnb 目標日期顯示 5 人 4 晚 NT$46,101；2 Shower、2 Toilet、廚房與洗衣機。整個二樓且僅能走樓梯，新上架零評價，繁華街夜間噪音風險較高。",
     "observation": {
       "property_id": "airbnb_central_4br_2shower",
       "property_name": "繁華街區 4 房整層住宿（Airbnb）",
@@ -634,11 +634,11 @@
       "source_urls": [
         "https://www.airbnb.com.tw/rooms/1740296204787382563?check_in=2027-05-13&check_out=2027-05-17&adults=5"
       ],
-      "checked_at": "2026-09-18T09:28:30+08:00",
+      "checked_at": "2026-09-19T18:46:26+08:00",
       "confidence": "HIGH",
-      "notes": "Airbnb 顯示 5 位成人、4 晚 NT$46,101，較 9/15 低 NT$336（0.72%），未達通知門檻；4 間臥室、2 間淋浴、2 間廁所、廚房與僅樓梯可達二樓的動線風險未變。"
+      "notes": "Airbnb 顯示 5 位成人、4 晚 NT$46,101，與 9/18 相同；4 間臥室、2 間淋浴、2 間廁所、廚房與僅樓梯可達二樓的動線風險未變。"
     },
-    "history_count": 16,
+    "history_count": 17,
     "availability_status": "AVAILABLE",
     "display_price_twd": 46101,
     "accommodation_tax_status": "UNKNOWN",
@@ -647,7 +647,7 @@
     "price_per_person_twd": 9220,
     "effective_price_per_person_twd": null,
     "upgrade_cost_vs_white_shisa_twd": null,
-    "displayed_price_difference_twd": 17360,
+    "displayed_price_difference_twd": 17774,
     "budget_limit_twd": 50000,
     "within_budget": true,
     "score": 43,
@@ -731,7 +731,7 @@
     "price_per_person_twd": 7664,
     "effective_price_per_person_twd": null,
     "upgrade_cost_vs_white_shisa_twd": null,
-    "displayed_price_difference_twd": 9581,
+    "displayed_price_difference_twd": 9995,
     "budget_limit_twd": 50000,
     "within_budget": true,
     "score": 69,
@@ -896,7 +896,7 @@
     "price_per_person_twd": 14150,
     "effective_price_per_person_twd": null,
     "upgrade_cost_vs_white_shisa_twd": null,
-    "displayed_price_difference_twd": 42007,
+    "displayed_price_difference_twd": 42421,
     "budget_limit_twd": 50000,
     "within_budget": false,
     "score": 28,
