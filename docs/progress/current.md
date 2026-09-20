@@ -1,7 +1,7 @@
 # 宮古島家庭旅行 — current（當前焦點）
 
-## 一句話狀態（2026-09-19）
-本次快速掃描沒有符合通知規則的重要變化；NT$50,000 內仍以 White Shisa、The Villa Miyako、南國旅荘與繁華街 Airbnb 為可訂候選，Coral Sea Villa 等目標日期開放後再比較。
+## 一句話狀態（2026-09-20）
+本次快速掃描沒有符合通知規則的重要變化；Villa Aparagi 目標日期重新顯示可訂，但約 NT$72,864，超過 NT$50,000 硬上限，因此不發通知也不列入推薦。
 
 ## 下一步
 1. 每天 08:30 依排程執行住宿監看；週一／週四做完整掃描，2026-11-14 起每日完整掃描。
@@ -10,11 +10,11 @@
 4. 南國旅荘アイランド NT$41,485 維持低價備選；先確認停車位到入口、房間、2 間廁所與 2 間淋浴的無階差動線，以及 2027 宿泊稅與實際扣款時點。
 5. 繁華街區 4 房整層只列備案：整個二樓需走樓梯，且目前零評價；除非長輩動線可接受，不優先選。
 6. White Shisa 免費取消方案 NT$28,327 雖便宜但只有 1 廁；保留作價格 Benchmark，不視為通過新住宿硬門檻。
-7. PRIVATE INGYA、Villaze、Feliz 與 Villa OLOO 仍超過 NT$50,000；Villa Aparagi 本次日曆仍未顯示目標日期價格，Villa Capri 3BR 仍無可售房型。Feliz 已確認 5 人連泊最終總價 JPY 429,525，但衛浴數仍為 UNKNOWN。
+7. PRIVATE INGYA、Villa Aparagi、Villaze、Feliz 與 Villa OLOO 仍超過 NT$50,000；Villa Aparagi 已重新顯示目標日期可訂，依官方房價與早訂連泊方案規則計算為 JPY 352,000。Villa Capri 3BR 仍無可售房型；Feliz 維持 JPY 429,525，衛浴數仍為 UNKNOWN。
 8. 持續查星宇 2027 年 5 月票價；開賣後確認 5/13 去、5/17 回的直飛班次與價格。
 9. 住宿拍板後刪除另一套近端補給線；出發前一週重查各超市營業時間、DAY 2 雲量／風速及前濱停車場夜間現場規則。
 
-## 磁碟實況（2026-09-19）
+## 磁碟實況（2026-09-20）
 - 主網站由 docs/docsite.config.json 與 docs/site 自動產生。
 - 根目錄 index.html 是 GitHub Pages 的單頁版。
 - 公開網址：https://hdmer-app.github.io/miyakojima-family-trip-2027/
@@ -22,7 +22,7 @@
 - DAY 2 透明獨木舟只作天候備選；公開資料雖涵蓋 79 歲，仍以業者書面確認與當日海況為準。
 - 租車頁以 Toyota／ORIX、交通部公路局官方資料整理；2027 正式車價仍待預約畫面確認。
 - 住宿監看實作位於 `docs/accommodation-watch/`，正式頁面為 `docs/site/accommodation-watch.html`；根目錄單頁版已包含 `#accommodation-watch`。
-- 住宿資料更新至 2026-09-19：White Shisa 免費取消方案 NT$28,327（不可退款 NT$25,656）、南國旅荘アイランド NT$41,485、繁華街區 4 房整層 Airbnb NT$46,101、The Villa Miyako 公開住宿價 NT$38,322（另列稅費 NT$4,773），皆在硬上限內；White Shisa 較前次下降 1.44%，其餘兩個本次快速掃描的平價候選價格未變，均未達 5% 通知門檻。最近一次 full 掃描的臺灣銀行 JPY 即期賣出為 0.2070；PRIVATE INGYA JPY 290,000、Villaze JPY 270,920、Feliz JPY 429,525 與 Villa OLOO NT$70,748 均超過硬上限。Villa Aparagi 目標日期仍未顯示價格，Villa Capri 3BR 無可售房型，Hotel ESTRELLAS 維持最近一次 full 掃描的「空室待ち」。宮古島／沖繩官方宿泊稅規則最近一次 full 掃描核對為 2027-02-01 起合計 2%。
+- 住宿資料更新至 2026-09-20：White Shisa 免費取消方案 NT$28,327（不可退款 NT$25,656）、南國旅荘アイランド NT$41,485、繁華街區 4 房整層 Airbnb NT$46,101、The Villa Miyako 公開住宿價 NT$38,322（另列稅費 NT$4,773），皆在硬上限內；本次快速掃描價格未變。最近一次 full 掃描的臺灣銀行 JPY 即期賣出為 0.2070；PRIVATE INGYA JPY 290,000、Villa Aparagi JPY 352,000、Villaze JPY 270,920、Feliz JPY 429,525 與 Villa OLOO NT$70,748 均超過硬上限。Villa Aparagi 目標日期已重新顯示可訂，但約 NT$72,864；依通知規則，超過 NT$50,000 不發 alert。Villa Capri 3BR 仍無可售房型，Hotel ESTRELLAS 維持最近一次 full 掃描的「空室待ち」。宮古島／沖繩官方宿泊稅規則最近一次 full 掃描核對為 2027-02-01 起合計 2%。
 - Feliz 官方 Chillnn 已可完成 5 位成人、2027/5/13–5/17、連泊方案、兩房泳池房型的選擇，顯示折扣前 JPY 477,250、最終總價 JPY 429,525；以最近一次 full 掃描匯率換算約 NT$88,912，遠超預算。Toilet 與 Bathroom/Shower 數量仍維持 UNKNOWN。
 - 本次新發現的 Airbnb（3 房、2 衛浴、2 廁所、5 張床、廚房）符合設施門檻，但指定日期顯示不可預訂，因此未加入正式監看清單。
 - 本次另發現 Airbnb「櫻花～宮古島～」公開頁標示 4 房、2 廁所、2 淋浴、廚房及洗衣乾衣設備；精確日期頁面連線錯誤，且房東同棟居住使整棟獨享條件仍不明，未達可新增門檻，暫不加入正式監看。
