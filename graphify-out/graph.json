@@ -684,14 +684,14 @@
       "norm_label": "\u5bae\u53e4\u5cf6\u5bb6\u5ead\u65c5\u884c \u2014 current(\u7576\u524d\u7126\u9ede)"
     },
     {
-      "label": "\u4e00\u53e5\u8a71\u72c0\u614b\uff082026-09-24\uff09",
+      "label": "\u4e00\u53e5\u8a71\u72c0\u614b\uff082026-09-29\uff09",
       "file_type": "document",
       "source_file": "docs/progress/current.md",
       "source_location": "L3",
       "_origin": "ast",
-      "id": "docs_progress_current_\u4e00\u53e5\u8a71\u72c0\u614b_2026_09_24",
+      "id": "docs_progress_current_\u4e00\u53e5\u8a71\u72c0\u614b_2026_09_29",
       "community": 1,
-      "norm_label": "\u4e00\u53e5\u8a71\u72c0\u614b(2026-09-24)"
+      "norm_label": "\u4e00\u53e5\u8a71\u72c0\u614b(2026-09-29)"
     },
     {
       "label": "\u4e0b\u4e00\u6b65",
@@ -704,14 +704,14 @@
       "norm_label": "\u4e0b\u4e00\u6b65"
     },
     {
-      "label": "\u78c1\u789f\u5be6\u6cc1\uff082026-09-24\uff09",
+      "label": "\u78c1\u789f\u5be6\u6cc1\uff082026-09-29\uff09",
       "file_type": "document",
       "source_file": "docs/progress/current.md",
       "source_location": "L17",
       "_origin": "ast",
-      "id": "docs_progress_current_\u78c1\u789f\u5be6\u6cc1_2026_09_24",
+      "id": "docs_progress_current_\u78c1\u789f\u5be6\u6cc1_2026_09_29",
       "community": 1,
-      "norm_label": "\u78c1\u789f\u5be6\u6cc1(2026-09-24)"
+      "norm_label": "\u78c1\u789f\u5be6\u6cc1(2026-09-29)"
     },
     {
       "label": "phase-05-accommodation-watch.md",
@@ -1712,7 +1712,7 @@
       "source_location": "L3",
       "weight": 1.0,
       "source": "docs_progress_current_\u5bae\u53e4\u5cf6\u5bb6\u5ead\u65c5\u884c_current_\u7576\u524d\u7126\u9ede",
-      "target": "docs_progress_current_\u4e00\u53e5\u8a71\u72c0\u614b_2026_09_24",
+      "target": "docs_progress_current_\u4e00\u53e5\u8a71\u72c0\u614b_2026_09_29",
       "confidence_score": 1.0
     },
     {
@@ -1732,7 +1732,7 @@
       "source_location": "L17",
       "weight": 1.0,
       "source": "docs_progress_current_\u5bae\u53e4\u5cf6\u5bb6\u5ead\u65c5\u884c_current_\u7576\u524d\u7126\u9ede",
-      "target": "docs_progress_current_\u78c1\u789f\u5be6\u6cc1_2026_09_24",
+      "target": "docs_progress_current_\u78c1\u789f\u5be6\u6cc1_2026_09_29",
       "confidence_score": 1.0
     },
     {
@@ -2017,5 +2017,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "c52676b49bb1f80040c12ead26eb5730692e1383"
+  "built_at_commit": "1ae4f5142d98fa64f2da16f40a606b142e842b11"
 }
