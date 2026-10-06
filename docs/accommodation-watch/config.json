@@ -26,10 +26,10 @@
   },
   "currency": {
     "pair": "JPY/TWD",
-    "jpy_to_twd": 0.203,
+    "jpy_to_twd": 0.2031,
     "rate_kind": "Bank of Taiwan spot selling",
     "source": "https://rate.bot.com.tw/xrt?Lang=en-US",
-    "checked_at": "2026-09-24T08:31:04+08:00"
+    "checked_at": "2026-10-06T09:47:00+08:00"
   },
   "accommodation_tax": {
     "effective_from": "2027-02-01",
