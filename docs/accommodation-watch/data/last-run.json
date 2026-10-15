@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-10-08T00:42:48.899Z",
+  "checked_at": "2026-10-15T05:13:58.970Z",
   "mode": "full",
   "target_property_ids": [
     "white_shisa",
@@ -13,14 +13,15 @@
     "the_villa_miyako",
     "hotel_estrellas",
     "villa_oloo",
-    "coral_sea_villa_okinawa_miyakojima"
+    "coral_sea_villa_okinawa_miyakojima",
+    "airbnb_ikema_oceanfront_3br",
+    "airbnb_dolphin_miyako"
   ],
-  "observations_appended": 12,
-  "actionable_event_count": 0,
-  "result": "NO_ACTIONABLE_CHANGE",
+  "observations_appended": 14,
+  "actionable_event_count": 5,
+  "result": "ACTIONABLE_CHANGE",
   "manual_check_required": [
     "villa_aparagi",
-    "the_villa_miyako",
     "hotel_estrellas"
   ]
 }

@@ -26,10 +26,10 @@
   },
   "currency": {
     "pair": "JPY/TWD",
-    "jpy_to_twd": 0.2039,
+    "jpy_to_twd": 0.2069,
     "rate_kind": "Bank of Taiwan spot selling",
     "source": "https://rate.bot.com.tw/xrt?Lang=en-US",
-    "checked_at": "2026-10-08T08:35:53+08:00"
+    "checked_at": "2026-10-15T13:04:09+08:00"
   },
   "accommodation_tax": {
     "effective_from": "2027-02-01",
@@ -456,6 +456,74 @@
         "beach_drive_minutes": null
       },
       "notes": "Morris 指定納入最終名單。機票確認且 2027/05/13–05/17 可訂時才進入下訂比較。官方資料為 1 樓 3 間臥室、2 樓和室、2 Toilet、Unit Bath＋獨立 Shower Room；屋頂 Jacuzzi 與 2 樓需要樓梯，停車位到 1 樓臥室、廁所與淋浴的必要動線仍須書面確認。價格、取消條款、付款時點與 2027 宿泊稅維持 UNKNOWN。"
+    },
+    {
+      "id": "airbnb_ikema_oceanfront_3br",
+      "property_name": "池間島絕景海景獨棟",
+      "priority": "NEW_DISCOVERY",
+      "quick_watch": false,
+      "official_url": "https://www.airbnb.com.tw/rooms/1742495690737898930",
+      "booking_url": "https://www.airbnb.com.tw/rooms/1742495690737898930?check_in=2027-05-13&check_out=2027-05-17&adults=5&currency=TWD",
+      "facilities": {
+        "area_sqm": 94,
+        "bedrooms": 3,
+        "real_beds": 4,
+        "real_bed_capacity": 8,
+        "sofa_beds": 0,
+        "futons": 2,
+        "comfortable_for_5_adults": true,
+        "toilets": 2,
+        "bathrooms": 1,
+        "showers": 2,
+        "outdoor_rinse_showers": 1,
+        "washbasins": 2,
+        "single_story": true,
+        "stairs_required_for_elderly_guest": false,
+        "kitchen": true,
+        "washer": true,
+        "dryer": true,
+        "dishwasher": null,
+        "private_pool": false,
+        "bbq": true,
+        "beach_name": "池間島住宿前方海灘",
+        "beach_walk_minutes": 1,
+        "beach_drive_minutes": null
+      },
+      "notes": "2026-10-15 新發現。Airbnb 公開頁確認單層整棟、3 間臥室、2 Toilet、室內浴室淋浴加室外熱水淋浴、完整廚房、洗衣烘衣與住宿前方海灘；廚房及浴室入口有 20–30 公分高低差，兩間廁所空間較小。"
+    },
+    {
+      "id": "airbnb_dolphin_miyako",
+      "property_name": "海景旅館 Dolphin 宮古島",
+      "priority": "NEW_DISCOVERY",
+      "quick_watch": false,
+      "official_url": "https://www.airbnb.com.tw/rooms/1338869740096161672",
+      "booking_url": "https://www.airbnb.com.tw/rooms/1338869740096161672?check_in=2027-05-13&check_out=2027-05-17&adults=5&currency=TWD",
+      "facilities": {
+        "area_sqm": null,
+        "bedrooms": 3,
+        "real_beds": 3,
+        "real_bed_capacity": 4,
+        "sofa_beds": 0,
+        "futons": 2,
+        "comfortable_for_5_adults": true,
+        "toilets": 2,
+        "bathrooms": 2,
+        "showers": 2,
+        "outdoor_rinse_showers": 1,
+        "washbasins": 2,
+        "single_story": false,
+        "stairs_required_for_elderly_guest": true,
+        "kitchen": true,
+        "washer": true,
+        "dryer": true,
+        "dishwasher": null,
+        "private_pool": false,
+        "bbq": true,
+        "beach_name": "住宿附近私人海灘",
+        "beach_walk_minutes": 5,
+        "beach_drive_minutes": null
+      },
+      "notes": "2026-10-15 新發現。Airbnb 公開頁確認 3 間臥室、2 Bathroom、2 Toilet、廚房、洗衣機與烘衣機；步行約 5 分鐘到海灘。雙層建築與屋頂露臺須走樓梯，長輩動線需納入取捨。"
     }
   ]
 }
