@@ -2,6 +2,10 @@
 
 切換必讀：[progress/current.md](progress/current.md)。目前已訂行程為 2027/3/13–3/17；機票已出票，住宿已訂 Villa Blue Terasu 宮古島，租車待使用者確認。
 
+## 接手狀態：公開頁仍未更新
+
+本機三月版已推送至 commit 0aef013，但公開網址仍回傳五月舊版。下次先查 GitHub Pages／Actions／發布分支，完成部署後實抓公開首頁與每日行程驗證。詳細記錄見 [progress/current.md](progress/current.md)。
+
 ## 目前進度
 
 | 日期 | 安排 | 狀態 |
