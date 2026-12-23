@@ -21,27 +21,19 @@ function mainOf(html) {
 const pages = [
   ['overview', 'index.html'],
   ['itinerary', 'roadmap.html'],
-  ['maps', 'maps.html'],
   ['rental', 'rental.html'],
   ['stay', 'stay.html'],
-  ['accommodation-watch', 'accommodation-watch.html'],
-  ['food', 'food.html'],
-  ['souvenirs', 'souvenirs.html'],
-  ['research', 'research.html'],
+  ['planning', 'research.html'],
 ];
 
 const labels = {
-  overview: '旅程總覽', itinerary: '每日行程', maps: '路線地圖',
-  rental: '租車規劃', stay: '住宿比較', food: '餐飲安排',
-  'accommodation-watch': '住宿監看',
-  souvenirs: '特色商店・紀念品', research: '規劃比較',
+  overview: '旅程總覽', itinerary: '每日行程',
+  rental: '租車', stay: '住宿', planning: '規劃依據',
 };
 
 const hrefMap = {
-  'index.html': '#overview', 'roadmap.html': '#itinerary', 'maps.html': '#maps',
-  'rental.html': '#rental', 'stay.html': '#stay', 'food.html': '#food',
-  'accommodation-watch.html': '#accommodation-watch',
-  'souvenirs.html': '#souvenirs', 'research.html': '#research',
+  'index.html': '#overview', 'roadmap.html': '#itinerary',
+  'rental.html': '#rental', 'stay.html': '#stay', 'research.html': '#planning',
 };
 
 let sections = pages.map(([id, file]) => {
@@ -53,6 +45,8 @@ let sections = pages.map(([id, file]) => {
 }).join('\n');
 
 sections = sections
+  .replaceAll('2027.05.13 — 05.17', '2027.03.13 — 03.17')
+  .replaceAll('機票已出票：</strong>3/13 JX891 桃園 10:55 → 下地島 13:00；3/17 JX890 下地島 14:00 → 桃園 14:10。', '機票已出票：</strong>3/13 JX891 桃園 10:55 → 下地島 13:00；3/17 JX890 下地島 14:00 → 桃園 14:10。')
   .replaceAll('高優先未決議（移植正確性風險）', '出發前必須確認')
   .replaceAll('設計偏差（已拍板，不再重議）', '已確定的規劃原則')
   .replaceAll('Open decisions', 'Before booking')
@@ -69,16 +63,16 @@ const output = `<!doctype html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="2027 年 5 月宮古島五天四夜家庭自駕旅行規劃：星宇航班、平房包棟住宿、租車保險、超市補給、低負擔夜間觀星、透明獨木舟與燒肉午餐。">
+  <meta name="description" content="2027 年 3 月宮古島五天四夜家庭旅行規劃：星宇航班、平房包棟住宿、租車保險、超市補給、低負擔夜間觀星、透明獨木舟與燒肉午餐。">
   <title>2027 宮古島家庭旅行｜5 天 4 夜</title>
   <style>${baseCss}\n${travelCss}</style>
 </head>
 <body>
   <header class="topbar single-site-nav"><div class="shell topbar-inner">
-    <a class="brand" href="#overview"><span class="brand-mark">MMY</span><span>宮古島家庭旅行<br><span class="brand-sub">2027.05.13 — 05.17 · 5 位大人</span></span></a>
+    <a class="brand" href="#overview"><span class="brand-mark">MMY</span><span>宮古島家庭旅行<br><span class="brand-sub">2027.03.13 — 03.17 · 5 位大人</span></span></a>
     <nav class="nav" aria-label="單頁網站導航">${nav}</nav>
   </div></header>
-  <div class="flight-alert"><strong>先別訂不可退方案：</strong>星宇官網尚無 2027 年 5 月適用票價；5/13（四）去、5/17（一）回符合現行基準班次，但仍須等 2027 班表與票價確認。</div>
+  <div class="flight-alert"><strong>機票已出票：</strong>3/13 JX891 桃園 10:55 → 下地島 13:00；3/17 JX890 下地島 14:00 → 桃園 14:10。</div>
   <main>${sections}</main>
   <footer class="footer"><div class="shell">宮古島家庭旅行 · 最後查核 ${siteConfig.updated}<br><span class="photo-credit">首頁照片：<a href="https://commons.wikimedia.org/wiki/File:Miyako%27s_best_beach_(51924567535).jpg" target="_blank" rel="noreferrer">Raita Futo／Wikimedia Commons</a>，CC BY 2.0（裁切顯示）</span></div></footer>
   <script>
@@ -96,3 +90,5 @@ const output = `<!doctype html>
 
 fs.writeFileSync(path.join(rootDir, 'index.html'), output);
 console.log(`[standalone] 完成 → ${path.join(rootDir, 'index.html')}`);
+
+
