@@ -1,6 +1,6 @@
 # 宮古島家庭旅行 2027
 
-目前行程：2027/3/13–3/17，五位同行。機票已出票、住宿已訂 Villa Blue Terasu 宮古島；租車待使用者確認。
+目前行程：2027/3/13–3/17，五位同行。機票已出票、住宿已訂 Villa Blue Terasu 宮古島；ALIVIO 已預約，接送待核對。
 
 - 當前狀態：[docs/progress/current.md](docs/progress/current.md)
 - 正式行程：[docs/research/2027-03-13-miyakojima-booked-trip/final/itinerary.md](docs/research/2027-03-13-miyakojima-booked-trip/final/itinerary.md)
