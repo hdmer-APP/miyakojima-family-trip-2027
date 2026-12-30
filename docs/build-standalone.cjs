@@ -46,7 +46,7 @@ let sections = pages.map(([id, file]) => {
 
 sections = sections
   .replaceAll('2027.05.13 — 05.17', '2027.03.13 — 03.17')
-  .replaceAll('機票已出票：</strong>3/13 JX891 桃園 10:55 → 下地島 13:00；3/17 JX890 下地島 14:00 → 桃園 14:10。', '機票已出票：</strong>3/13 JX891 桃園 10:55 → 下地島 13:00；3/17 JX890 下地島 14:00 → 桃園 14:10。')
+  .replaceAll('機票已出票：</strong>3/13 JX886 桃園 10:55 → 下地島 13:00；3/17 JX887 下地島 14:00 → 桃園 14:10。', '機票已出票：</strong>3/13 JX886 桃園 10:55 → 下地島 13:00；3/17 JX887 下地島 14:00 → 桃園 14:10。')
   .replaceAll('高優先未決議（移植正確性風險）', '出發前必須確認')
   .replaceAll('設計偏差（已拍板，不再重議）', '已確定的規劃原則')
   .replaceAll('Open decisions', 'Before booking')
@@ -72,7 +72,7 @@ const output = `<!doctype html>
     <a class="brand" href="#overview"><span class="brand-mark">MMY</span><span>宮古島家庭旅行<br><span class="brand-sub">2027.03.13 — 03.17 · 5 位大人</span></span></a>
     <nav class="nav" aria-label="單頁網站導航">${nav}</nav>
   </div></header>
-  <div class="flight-alert"><strong>機票已出票：</strong>3/13 JX891 桃園 10:55 → 下地島 13:00；3/17 JX890 下地島 14:00 → 桃園 14:10。</div>
+  <div class="flight-alert"><strong>機票已出票：</strong>3/13 JX886 桃園 10:55 → 下地島 13:00；3/17 JX887 下地島 14:00 → 桃園 14:10。</div>
   <main>${sections}</main>
   <footer class="footer"><div class="shell">宮古島家庭旅行 · 最後查核 ${siteConfig.updated}<br><span class="photo-credit">首頁照片：<a href="https://commons.wikimedia.org/wiki/File:Miyako%27s_best_beach_(51924567535).jpg" target="_blank" rel="noreferrer">Raita Futo／Wikimedia Commons</a>，CC BY 2.0（裁切顯示）</span></div></footer>
   <script>
